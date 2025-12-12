@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2020", // Código moderno pero compatible con navegadores
+    "module": "ESNext", // Módulos ES para compatibilidad con navegadores modernos
+    "outDir": "./dist", // Carpeta de salida
+    "rootDir": "./src", // Carpeta de entrada
+    "strict": true,     // Habilita todas las verificaciones estrictas de tipos
+    "sourceMap": true   // Permite depurar en el navegador
+  },
+  "include": ["src"]    // Incluye todos los archivos en la carpeta src
+}

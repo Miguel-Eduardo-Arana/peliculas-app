@@ -1,0 +1,18 @@
+ /* estilos generales para el cuerpo de la página */
+ body {
+  font-family: Arial, sans-serif; /* fuente legible */
+  background-color: #f4f4f4; /* color de fondo claro */
+  padding: 20px; /* espacio alrededor del contenido */
+}
+
+h1 {
+  color: #2c3e50; /* color azul oscuro */
+  text-align: center; /* texto centrado */
+}
+
+.pelicula {
+  margin-bottom: 15px; /* espacio entre películas */
+  padding: 10px; /* espacio interno */
+  border: 1px solid #ccc; /* borde gris claro */
+  border-radius: 5px; /* bordes redondeados */
+}
